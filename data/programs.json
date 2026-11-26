@@ -1,7 +1,7 @@
 {
   "_type": "programsOverview",
-  "intro": "ICCR Academy runs on a blended-learning model: accredited, live online academics during the day, taught alongside in-person Islamic studies — all held within the Masjid, guided by Muslim administrators, staff, and instructors.",
-  "gradeRange": "Grades 4–12, growing toward full K–12",
+  "intro": "ICCR Academy is a full-time, Cognia-accredited Islamic school serving grades 3–12: quality academics alongside daily, in-person Qur'anic and Islamic studies — all within the Masjid community.",
+  "gradeRange": "Grades 3–12, growing toward full K–12",
   "islamic": {
     "kicker": "Rooted in Revelation",
     "title": "Islamic Studies Curriculum",
@@ -20,16 +20,18 @@
   "academic": {
     "kicker": "Built on Rigor",
     "title": "Academic Curriculum",
-    "summary": "A fully accredited online public school program, brought to life with real-time instruction, hands-on support, and enrichment beyond the screen.",
+    "summary": "A Cognia-accredited education combining Iowa Core-aligned academics, engaging instruction, personalized support, and enriching experiences that prepare students for future success.",
     "subjects": [
-      "Accredited online public school partnership",
-      "Live daily classes with proctor supervision",
-      "One-on-one tutoring in Math, Science & ELA",
-      "Art & studio classes",
-      "Physical education",
-      "Life-skills instruction",
-      "Structured extracurricular activities",
-      "Field trips tied directly to class material"
+      "<strong>Grades 3–8:</strong> Daily, in-person instruction using an Iowa Core-aligned curriculum",
+      "<strong>Grades 9–12:</strong> Blended learning in partnership with Instructional Services of Iowa",
+      "<strong>Live Online Instruction:</strong> Certified teachers providing interactive academic lessons",
+      "<strong>Face-to-Face Academic Support:</strong> Personalized instruction and one-on-one tutoring in Math, Science, ELA, and History",
+      "<strong>Advanced Coursework:</strong> Honors and Advanced Placement (AP) courses",
+      "<strong>Daily In-Person Islamic Education:</strong> Qur'an, Arabic, Islamic Studies, Fiqh, Aqeedah, and Tarbiyah",
+      "<strong>Physical Education:</strong> Activities promoting fitness, teamwork, and wellness",
+      "<strong>Enrichment Programs:</strong> Hands-on learning, creative projects, and life skills",
+      "<strong>After-School Clubs:</strong> Opportunities to explore interests and develop new skills",
+      "<strong>Educational Field Trips:</strong> Meaningful learning experiences beyond the classroom"
     ]
   }
 }

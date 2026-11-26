@@ -1,9 +1,30 @@
 [
-  { "question": "What grade levels does ICCR Academy currently serve?", "answer": "ICCRA currently enrolls students in grades 4 through 12. We're actively working toward becoming a full K–12 Islamic school in the coming years." },
-  { "question": "What does a typical school day look like?", "answer": "Students attend live, proctor-supervised online academic classes through our accredited school partner, then transition to in-person Islamic studies at the Masjid — Qur'an, Arabic, Fiqh, and more — taught face to face by our instructors." },
-  { "question": "Is ICCR Academy accredited?", "answer": "Yes. Academic instruction is delivered through an accredited online public school partner, giving students a recognized, transferable academic record alongside their Islamic studies." },
-  { "question": "Does my child need prior Qur'an or Arabic experience to enroll?", "answer": "No. Our Islamic studies instructors meet students at their current level, whether they're just beginning to read Arabic or are already well into memorization." },
-  { "question": "What is the higher-level Islamic studies track?", "answer": "Starting in grade 7, students move into a dedicated Islamic studies curriculum covering Aqeedah, Fiqh, and Tarbiyah in greater depth. You can see the full breakdown on our Curriculum page." },
-  { "question": "Is admission open year-round?", "answer": "Yes, ICCRA accepts applications on a rolling basis for the current school year, space permitting. We recommend reaching out early to confirm availability for your student's grade." },
-  { "question": "How do I request more information before applying?", "answer": "Visit the Admissions page to request information, schedule a tour, or start an application — all from the same place." }
+  {
+    "question": "What grade levels does ICCR Academy currently serve?",
+    "answer": "ICCRA currently enrolls students in grades 3 through 12. We're actively working toward becoming a full K–12 Islamic school in the coming years."
+  },
+  {
+    "question": "What does a typical school day look like?",
+    "answer": "Students in Grades 3–8 receive daily, in-person academic instruction using an Iowa Core-aligned curriculum. Grades 9–12 follow a blended learning model, combining live online classes with certified teachers and personalized, face-to-face tutoring. All students participate in daily, in-person Islamic Studies, Qur'an, Arabic, Fiqh, and Tarbiyah, along with PE, enrichment activities, and other opportunities for growth."
+  },
+  {
+    "question": "Is ICCR Academy accredited?",
+    "answer": "Yes! ICCR Academy is accredited by Cognia, a globally recognized accreditation organization. This accreditation reflects our commitment to quality education and continuous school improvement."
+  },
+  {
+    "question": "What does the advanced Islamic studies program cover?",
+    "answer": "Beginning in Grade 7, students study Islamic beliefs (Aqeedah), Islamic practices and rulings (Fiqh), and character development (Tarbiyah) in greater depth. Visit our <a href=\"curriculum.html\">Curriculum page</a> for a grade-by-grade overview."
+  },
+  {
+    "question": "Is admission open year-round?",
+    "answer": "ICCRA accepts applications throughout the school year, depending on space availability and enrollment deadlines. Please contact us to confirm availability for your child's grade and discuss next steps."
+  },
+  {
+    "question": "How can I learn more before applying?",
+    "answer": "Visit our <a href=\"admissions.html\">Admissions page</a> to request more information or schedule a school tour. When you're ready, you can also begin your application there."
+  },
+  {
+    "question": "Does my child need prior Qur'an or Arabic experience to enroll?",
+    "answer": "No. Our Islamic studies instructors meet students at their current level, whether they're just beginning to read Arabic or are already well into memorization."
+  }
 ]
