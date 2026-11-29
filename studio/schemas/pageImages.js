@@ -30,7 +30,8 @@ export default {
     group('home', 'Homepage'),
     group('banners', 'Page banners'),
     group('why', 'Why ICCRA'),
-    group('life', 'Student Life')
+    group('life', 'Student Life'),
+    group('curriculum', 'Curriculum')
   ],
   fields: [
     // Homepage
@@ -61,7 +62,14 @@ export default {
     // Student Life gallery
     { ...photo('studentLifeGallery1', 'Student Life — large gallery photo'), group: 'life' },
     { ...photo('studentLifeGallery2', 'Student Life — gallery photo 2'), group: 'life' },
-    { ...photo('studentLifeGallery3', 'Student Life — gallery photo 3'), group: 'life' }
+    { ...photo('studentLifeGallery3', 'Student Life — gallery photo 3'), group: 'life' },
+    { ...photo('studentLifeGallery4', 'Student Life — gallery photo 4'), group: 'life' },
+    { ...photo('studentLifeGallery5', 'Student Life — gallery photo 5'), group: 'life' },
+    { ...photo('studentCouncil', 'Student Life — Student Council photo'), group: 'life' },
+
+    // Curriculum page
+    { ...photo('islamicPhoto1', 'Curriculum — Islamic Studies photo 1'), group: 'curriculum' },
+    { ...photo('islamicPhoto2', 'Curriculum — Islamic Studies photo 2'), group: 'curriculum' }
   ],
   preview: { prepare: () => ({ title: 'Site Photos' }) }
 };
