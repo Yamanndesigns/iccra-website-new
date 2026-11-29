@@ -78,7 +78,7 @@ async function loadFaculty() {
     const hasPeople = data && (data.administration.length || data.teachers.length || data.committee.length);
     if (!hasPeople) return fallback();
     // Initials are optional in the Studio; derive them for the no-photo avatar
-    const initialsOf = name => (name || '').replace(/^Dr\.\s*/, '').split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase();
+    const initialsOf = name => (name || '').replace(/^(Dr|Mr|Mrs|Ms|Br|Sr)\.\s*/, '').split(/\s+/).map(w => w[0]).slice(0, 2).join('').toUpperCase();
     [...data.administration, ...data.teachers, ...data.committee].forEach(p => { p.initials = p.initials || initialsOf(p.name); });
     return data;
   } catch (err) {
