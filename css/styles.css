@@ -564,3 +564,19 @@ img[data-cms] { transition: opacity 0.3s ease; }
   .hero-split .page-hero-inner > * { max-width: 46%; }
 }
 
+/* =========================================================
+   HOMEPAGE BANNER SLIDESHOW (cross-fading photos behind the headline)
+   ========================================================= */
+.hero-slides { position: absolute; inset: 0; z-index: 0; }
+.hero-slides .page-hero-bg { opacity: 0; transition: opacity 1.4s ease, transform 7s ease-out; transform: scale(1.04); }
+.hero-slides .page-hero-bg.is-active { opacity: 1; transform: scale(1); }
+.hero-dots { position: absolute; z-index: 3; right: var(--gutter); bottom: clamp(24px, 4vw, 40px); display: flex; gap: 8px; }
+.hero-dot { width: 9px; height: 9px; border-radius: 999px; border: 0; padding: 0; background: rgba(255,255,255,0.5); cursor: pointer; transition: width 0.3s, background 0.3s; box-shadow: 0 1px 4px rgba(0,0,0,0.3); }
+.hero-dot:hover { background: rgba(255,255,255,0.8); }
+.hero-dot[aria-current="true"] { width: 28px; background: #fff; }
+@media (prefers-reduced-motion: reduce) { .hero-slides .page-hero-bg { transition: none; transform: none; } }
+@media (max-width: 720px) {
+  .hero-slides { position: relative; aspect-ratio: 1 / 1; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); }
+  .hero-slides .page-hero-bg { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; -webkit-mask-image: none; mask-image: none; }
+  .hero-dots { right: 50%; transform: translateX(50%); bottom: 64px; }
+}

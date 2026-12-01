@@ -325,6 +325,40 @@ function initSlideshows() {
   });
 }
 
+/* ---------- Homepage banner slideshow ---------- */
+function initHeroSlides() {
+  const wrap = document.querySelector('.hero-slides');
+  if (!wrap || wrap.dataset.ready) return;
+  wrap.dataset.ready = '1';
+  const slides = [...wrap.querySelectorAll('.page-hero-bg')];
+  if (slides.length < 2) return;
+  const dotsWrap = wrap.querySelector('.hero-dots');
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let current = 0, timer = null;
+
+  const dots = slides.map((_, i) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'hero-dot';
+    b.setAttribute('aria-label', `Photo ${i + 1} of ${slides.length}`);
+    b.addEventListener('click', () => { go(i); restart(); });
+    dotsWrap.appendChild(b);
+    return b;
+  });
+  function go(i) {
+    current = (i + slides.length) % slides.length;
+    const next = slides[(current + 1) % slides.length];
+    if (next.loading === 'lazy') next.loading = 'eager'; // load the next photo ahead of time
+    slides.forEach((s, j) => s.classList.toggle('is-active', j === current));
+    dots.forEach((d, j) => d.setAttribute('aria-current', j === current ? 'true' : 'false'));
+  }
+  function restart() {
+    clearInterval(timer);
+    if (!reduceMotion) timer = setInterval(() => { if (!document.hidden) go(current + 1); }, 6000);
+  }
+  go(0);
+  restart();
+}
+
 /* ---------- Global init: call once site chrome has rendered ---------- */
 document.addEventListener('chrome:ready', (e) => {
   initReveals();
@@ -333,4 +367,5 @@ document.addEventListener('chrome:ready', (e) => {
   initTabs();
   initCarousels();
   initSlideshows();
+  initHeroSlides();
 });
