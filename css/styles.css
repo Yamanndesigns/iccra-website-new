@@ -666,3 +666,10 @@ img[data-cms] { transition: opacity 0.3s ease; }
   .hero-fit .hero-card h1 { font-size: clamp(2rem, 3.6vw, 3.2rem); text-shadow: none; }
 }
 
+/* Text box in the top corner — for photos where faces fill the bottom */
+@media (min-width: 721px) {
+  .hero-top { align-items: flex-start; }
+  .hero-top .page-hero-inner { padding-top: clamp(20px, 2.4vw, 32px); padding-bottom: 0; }
+}
+@media (min-width: 721px) { .hero-top .hero-card { max-width: 340px; } }
+
