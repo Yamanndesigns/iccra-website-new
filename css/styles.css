@@ -621,3 +621,13 @@ img[data-cms] { transition: opacity 0.3s ease; }
 .home-intro-text { max-width: 860px; margin: 0 auto; text-align: center; font-family: var(--font-display); font-size: clamp(1.15rem, 1.8vw, 1.45rem); line-height: 1.55; color: var(--ink); font-weight: 500; }
 @media (min-width: 721px) { .home-hero .hero-card { max-width: 440px; } }
 
+/* Banner text panel sits close to the left (or right) edge so more of the photo shows */
+@media (min-width: 721px) {
+  .page-hero-inner { max-width: none; padding-left: clamp(20px, 2.4vw, 36px); padding-right: clamp(20px, 2.4vw, 36px); padding-bottom: clamp(20px, 2.4vw, 32px); }
+  .hero-card { max-width: 420px; padding: 18px 22px 20px; }
+  .hero-card h1 { font-size: clamp(1.55rem, 2.3vw, 2.1rem); }
+  .hero-card .page-hero-lead { font-size: 0.9rem; }
+  .home-hero .hero-card { max-width: 400px; }
+  .hero-right .hero-card { max-width: 420px; }
+}
+
