@@ -589,3 +589,16 @@ img[data-cms] { transition: opacity 0.3s ease; }
   .hero-right .hero-card { max-width: 540px; }
 }
 
+/* Featured testimonial — pull quote + expandable full story */
+.testimonial-feature { position: relative; }
+.testimonial-feature .quote-mark { width: 44px; height: 33px; fill: rgba(255,255,255,0.22); margin-bottom: 18px; }
+.testimonial-feature .testimonial-highlight { font-family: var(--font-display); font-size: clamp(1.3rem, 2.1vw, 1.65rem); line-height: 1.45; font-weight: 600; margin-bottom: 24px; }
+.testimonial-story { position: relative; max-height: 9.6em; overflow: hidden; transition: max-height 0.6s ease; }
+.testimonial-story::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 4.5em; background: linear-gradient(180deg, rgba(8,24,50,0), var(--teal-deep)); transition: opacity 0.3s; }
+.testimonial-feature .testimonial-story p { font-family: var(--font-body, inherit); font-size: 0.98rem; line-height: 1.65; font-weight: 400; color: rgba(255,255,255,0.86); margin-bottom: 14px; }
+.testimonial-feature.is-open .testimonial-story { max-height: 120em; }
+.testimonial-feature.is-open .testimonial-story::after { opacity: 0; }
+.testimonial-more { margin: 6px 0 22px; padding: 0; border: 0; background: none; color: #fff; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.02em; cursor: pointer; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,0.5); }
+.testimonial-more:hover { text-decoration-color: #fff; }
+.testimonial-small { border-left: 3px solid var(--teal); }
+

@@ -1,7 +1,26 @@
 [
-  { "quote": "My son used to think school and Islamic studies lived in two separate worlds. At ICCRA, they finally overlap — he comes home talking about his science project and his tajweed lesson in the same breath, and honestly, so do we.", "attribution": "Parent of a 7th grade student", "featured": true },
-  { "quote": "The teachers actually know my daughter. Not just her name — her handwriting, her favorite surah, the subject she struggles with. That's rare.", "attribution": "Parent of a 5th grade student", "featured": false },
-  { "quote": "I like that it's live, not just videos. I can ask my teacher a question and she actually answers me right there.", "attribution": "10th grade student", "featured": false },
-  { "quote": "Every field trip somehow connects back to what they're learning. It never feels like a random day off — it feels like the lesson stepped outside.", "attribution": "Parent of a 9th grade student", "featured": false },
-  { "quote": "Moving from a full-time Islamic school to ICCRA's blended model made me nervous. A month in, my kids were more engaged than they'd ever been — and still finishing their Qur'an goals every week.", "attribution": "Parent of two ICCRA students", "featured": false }
+  {
+    "featured": true,
+    "highlight": "For a parent, there is no greater reassurance than knowing your child is in a safe environment, surrounded by dedicated teachers and a team that genuinely cares about her well-being and success.",
+    "quote": [
+      "Since my daughter enrolled at ICCR Academy in 2024, we have seen a remarkable improvement in her academic performance. Her progress has been impressive, not only in Arabic and Islamic studies but also in her core academic subjects. When comparing her ISASP scores from her time in public school with her results after enrolling at ICCR Academy, we have seen significant improvement.",
+      "One of the things that stands out most to us is the individualized attention students receive. With small class sizes, teachers are able to focus on each child's individual needs and provide the support necessary for academic growth. The dedication of the teachers and their commitment to maintaining high educational standards have made a tremendous difference in my daughter's learning experience.",
+      "Beyond academics, we truly appreciate the safe, nurturing, and Islamically supportive environment the school provides. The level of communication and connection between the school and parents is exceptional, something we felt was missing in our previous public school experience. We feel informed, involved, and confident that our daughter's educational and personal development are being prioritized.",
+      "Most importantly, my daughter is happy, enjoys going to school, and has developed meaningful, lasting friendships. For a parent, there is no greater reassurance than knowing your child is in a safe environment, surrounded by dedicated teachers and a team that genuinely cares about her well-being and success.",
+      "We are truly grateful for everything ICCR Academy has provided our family, and we look forward to seeing our daughter continue to grow academically, spiritually, and personally."
+    ],
+    "attribution": "Parent of an ICCR Academy student"
+  },
+  {
+    "quote": "When this school opened it became the answer to our family's needs. We joined out of desperation, and as a reprieve from the public school options we felt chained to. Our son was being bullied and it was reaching a point that was intolerable for both us and him. This school became a haven for him. He no longer had anxiety every morning before class, and the self-paced course work helps him build confidence and initiative. The amount of Quran and Arabic he is learning is the cherry on top.",
+    "attribution": "Parent of a 5th and 10th grader"
+  },
+  {
+    "quote": "Since my children have started going to ICCRA, they have improved greatly, both within their academics and with their deen. Choosing this school was a great choice. The staff and faculty are incredibly kind and work hard to make sure that students do well. They have wonderful extracurricular activities and field trips that are educational and fun.",
+    "attribution": "Parent of a 6th and 7th grader"
+  },
+  {
+    "quote": "As a parent of ICCRA I can attest that my kids have improved tremendously by being there. Their confidence in learning new materials and test taking has significantly improved. I am very pleased in placing my kids at ICCRA.",
+    "attribution": "Parent of a 3rd, 5th and 8th grader"
+  }
 ]

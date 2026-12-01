@@ -192,14 +192,34 @@ function renderTestimonials(items, featureSelector, sideSelector) {
   const sideMount = document.querySelector(sideSelector);
   const featured = items.find(t => t.featured) || items[0];
   const rest = items.filter(t => t !== featured);
+  const paras = q => (Array.isArray(q) ? q : [q]);
 
   if (featureMount) {
-    featureMount.innerHTML = `<p>&ldquo;${featured.quote}&rdquo;</p><footer>${featured.attribution}</footer>`;
+    const body = paras(featured.quote);
+    if (featured.highlight) {
+      // Long story: a pull quote up top, the first paragraph, and the rest behind "Read more"
+      featureMount.innerHTML = `
+        <svg class="quote-mark" viewBox="0 0 48 36" aria-hidden="true"><path d="M0 36V22C0 9 7 1.5 19 0l2 5.5C13.5 7.5 10 12 10 18h9v18H0zm27 0V22c0-13 7-20.5 19-22l2 5.5C40.5 7.5 37 12 37 18h9v18H27z"/></svg>
+        <p class="testimonial-highlight">${featured.highlight}</p>
+        <div class="testimonial-story" id="testimonialStory">
+          ${body.map(p => `<p>${p}</p>`).join('')}
+        </div>
+        <button type="button" class="testimonial-more" aria-expanded="false" aria-controls="testimonialStory">Read the full story</button>
+        <footer>${featured.attribution}</footer>`;
+      const btn = featureMount.querySelector('.testimonial-more');
+      btn.addEventListener('click', () => {
+        const open = featureMount.classList.toggle('is-open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        btn.textContent = open ? 'Show less' : 'Read the full story';
+      });
+    } else {
+      featureMount.innerHTML = `<p>&ldquo;${body.join(' ')}&rdquo;</p><footer>${featured.attribution}</footer>`;
+    }
   }
   if (sideMount) {
     sideMount.innerHTML = rest.slice(0, 3).map(t => `
       <blockquote class="testimonial-small">
-        <p>&ldquo;${t.quote}&rdquo;</p>
+        <p>&ldquo;${paras(t.quote).join(' ')}&rdquo;</p>
         <footer>${t.attribution}</footer>
       </blockquote>
     `).join('');
