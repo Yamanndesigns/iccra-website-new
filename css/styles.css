@@ -655,3 +655,14 @@ img[data-cms] { transition: opacity 0.3s ease; }
   .hero-fit .page-hero-bg { object-fit: contain; object-position: 88% center; z-index: 0; }
 }
 
+/* "Fit" banner v2 — navy gradient with the words on the left, large photo on the right fading into it */
+@media (min-width: 721px) {
+  .hero-fit { background: linear-gradient(100deg, #081832 0%, #0F2A52 55%, #1B3B6B 100%); align-items: center; }
+  .hero-fit .page-hero-blur { display: none; }
+  .hero-fit .page-hero-bg { left: auto; right: 0; width: 54%; object-fit: cover; object-position: center 45%;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 16%); mask-image: linear-gradient(90deg, transparent 0%, #000 16%); }
+  .hero-fit .page-hero-inner { padding-left: clamp(24px, 6vw, 96px); }
+  .hero-fit .hero-card { background: none; -webkit-backdrop-filter: none; backdrop-filter: none; box-shadow: none; padding: 0; max-width: 44%; }
+  .hero-fit .hero-card h1 { font-size: clamp(2rem, 3.6vw, 3.2rem); text-shadow: none; }
+}
+
