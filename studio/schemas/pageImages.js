@@ -52,7 +52,6 @@ export default {
     { ...photo('facultySlide3', 'Faculty — banner slide 3'), group: 'banners' },
     { ...photo('facultySlide4', 'Faculty — banner slide 4'), group: 'banners' },
     { ...photo('facultySlide5', 'Faculty — banner slide 5'), group: 'banners' },
-    { ...photo('facultySlide6', 'Faculty — banner slide 6'), group: 'banners' },
     { ...photo('facultySlide7', 'Faculty — banner slide 7'), group: 'banners' },
     { ...photo('studentLifeHero', 'Student Life — banner'), group: 'banners' },
     { ...photo('admissionsHero', 'Admissions — banner'), group: 'banners' },
