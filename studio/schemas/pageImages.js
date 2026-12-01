@@ -84,6 +84,7 @@ export default {
     { ...photo('studentLifeGallery4', 'Student Life — gallery photo 4'), group: 'life' },
     { ...photo('studentLifeGallery5', 'Student Life — gallery photo 5'), group: 'life' },
     { ...photo('studentCouncil', 'Student Life — Student Council photo'), group: 'life' },
+    { ...photo('studentLifeSpellingBee', 'Student Life — Spelling Bee photo'), group: 'life' },
 
     // Curriculum page
     { ...photo('islamicPhoto1', 'Curriculum — Islamic Studies photo 1'), group: 'curriculum' },
