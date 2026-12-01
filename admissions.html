@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=20261202">
+<link rel="stylesheet" href="css/styles.css?v=20261203">
 </head>
 <body data-page="admissions">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -43,6 +43,24 @@
         <p>Ready to move forward? Submit the enrollment application along with your student's academic records to begin the process.</p>
         <a href="mailto:iccra-administrator@crmosque.org?subject=ICCRA%20Application" class="btn btn-outline">Apply Today</a>
       </article>
+    </div>
+  </section>
+
+  <!-- STUDENT VIDEO -->
+  <section class="video-feature">
+    <div class="video-feature-inner reveal">
+      <div class="video-feature-text">
+        <p class="eyebrow">In Our Students' Words</p>
+        <h2>Hear from ICCR Academy students</h2>
+        <p class="section-lead">Press play to hear our students share what learning at ICCR Academy means to them.</p>
+        <a href="mailto:iccra-administrator@crmosque.org?subject=Schedule%20a%20Tour" class="btn btn-primary">Schedule a Tour</a>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="assets/admissions-video-poster.jpg" width="576" height="960">
+          <source src="assets/admissions-video.mp4" type="video/mp4">
+          Your browser can't play this video. <a href="assets/admissions-video.mp4">Download it here.</a>
+        </video>
+      </div>
     </div>
   </section>
 
@@ -91,9 +109,9 @@
   <defs><g id="khatam-star"><path d="M100 10 L118 70 L180 55 L134 100 L180 145 L118 130 L100 190 L82 130 L20 145 L66 100 L20 55 L82 70 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></g></defs>
 </svg>
 
-<script src="js/partials.js?v=20261202"></script>
-<script src="js/sanity-client.js?v=20261202"></script>
-<script src="js/main.js?v=20261202"></script>
+<script src="js/partials.js?v=20261203"></script>
+<script src="js/sanity-client.js?v=20261203"></script>
+<script src="js/main.js?v=20261203"></script>
 <script>
   initChrome('admissions');
   fetch('data/faq.json').then(r => r.json()).then(items => {
