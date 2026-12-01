@@ -122,19 +122,14 @@ h1, h2, h3, h4 { font-family: var(--font-display); font-weight: 600; color: var(
    INTERIOR PAGE HERO (image backdrop)
    ========================================================= */
 .page-hero { position: relative; padding: 0; color: var(--paper); overflow: hidden; background: var(--brand-navy); display: flex; align-items: flex-end; min-height: min(78vh, 760px); min-height: min(78svh, 760px); }
-.page-hero-bg { position: absolute; inset: 0; z-index: 0; object-fit: cover; width: 100%; height: 100%; object-position: center 45%; filter: saturate(1.08) contrast(1.04); }
-/* Hint of blue over the photo — light enough that the picture stays the focus */
-.page-hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(160deg, rgba(40,95,180,0.22) 0%, rgba(27,59,107,0.12) 55%, rgba(27,59,107,0.05) 100%); }
-/* Scrim only where the text sits (bottom-left), so the rest of the photo stays clear */
-.page-hero::after { content: ""; position: absolute; inset: 0; z-index: 1; background:
-  linear-gradient(0deg, rgba(6,18,42,0.9) 0%, rgba(6,18,42,0.62) 32%, rgba(6,18,42,0.16) 60%, rgba(6,18,42,0) 72%),
-  linear-gradient(90deg, rgba(6,18,42,0.55) 0%, rgba(6,18,42,0) 58%); }
+.page-hero-bg { position: absolute; inset: 0; z-index: 0; object-fit: cover; width: 100%; height: 100%; object-position: center 45%; filter: brightness(1.08) saturate(1.06); }
+/* No tint or dark shade over the photos — the text carries its own shadow so it stays readable */
 .page-hero-inner { position: relative; z-index: 2; width: 100%; max-width: var(--max); margin: 0 auto; padding: clamp(96px, 12vw, 140px) var(--gutter) clamp(40px, 6vw, 72px); }
-.breadcrumb { font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.85); margin-bottom: 14px; text-shadow: 0 1px 8px rgba(4,10,24,0.6); }
+.breadcrumb { font-size: 0.8rem; font-weight: 600; color: rgba(255,255,255,0.85); margin-bottom: 14px; text-shadow: 0 1px 2px rgba(0,0,0,0.7), 0 1px 10px rgba(0,0,0,0.6); }
 .breadcrumb a { color: rgba(255,255,255,0.92); }
 .breadcrumb a:hover { color: var(--white); }
-.page-hero h1 { color: var(--paper); font-weight: 800; font-size: clamp(2.5rem, 4.8vw, 3.9rem); max-width: 16ch; line-height: 1.06; letter-spacing: -0.015em; margin-bottom: 16px; text-shadow: 0 2px 4px rgba(4,10,24,0.35), 0 4px 28px rgba(4,10,24,0.55); }
-.page-hero-lead { max-width: 46ch; color: var(--white); font-size: 1.1rem; font-weight: 500; line-height: 1.55; text-shadow: 0 1px 3px rgba(4,10,24,0.5), 0 2px 14px rgba(4,10,24,0.55); }
+.page-hero h1 { color: var(--paper); font-weight: 800; font-size: clamp(2.5rem, 4.8vw, 3.9rem); max-width: 16ch; line-height: 1.06; letter-spacing: -0.015em; margin-bottom: 16px; text-shadow: 0 1px 2px rgba(0,0,0,0.6), 0 2px 8px rgba(0,0,0,0.5), 0 4px 30px rgba(0,0,0,0.45); }
+.page-hero-lead { max-width: 46ch; color: var(--white); font-size: 1.1rem; font-weight: 500; line-height: 1.55; text-shadow: 0 1px 2px rgba(0,0,0,0.8), 0 1px 6px rgba(0,0,0,0.65), 0 2px 18px rgba(0,0,0,0.5); }
 
 /* Homepage hero — a little taller and tighter than the interior pages */
 .home-hero { min-height: min(92vh, 880px); min-height: min(92svh, 880px); }
@@ -468,10 +463,10 @@ section { padding: var(--section-pad) 0; }
   .page-hero h1 { max-width: none; }
   /* Phones: photo on top (faces fully visible), bold text below on navy */
   .page-hero { display: block; min-height: 0; background: #0A1A38; }
-  .page-hero .page-hero-bg { position: relative; height: auto; aspect-ratio: 1 / 1; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); }
+  .page-hero .page-hero-bg { position: relative; height: auto; aspect-ratio: 1 / 1; }
   .home-hero .page-hero-bg { object-position: center 52%; }
   .page-hero::after { display: none; }
-  .page-hero .page-hero-inner { margin-top: -56px; padding-top: 0; padding-bottom: 48px; }
+  .page-hero .page-hero-inner { margin-top: 0; padding-top: 28px; padding-bottom: 48px; }
   .footer-inner { grid-template-columns: 1fr; }
   .timeline::before { left: 23px; }
   .newsletter-form { flex-direction: column; }
@@ -552,11 +547,9 @@ img[data-cms] { transition: opacity 0.3s ease; }
    SPLIT HERO — for tall photos: words on navy, full photo on the right
    ========================================================= */
 @media (min-width: 721px) {
-  .hero-split { background: linear-gradient(90deg, var(--teal-deep) 0%, var(--brand-navy) 100%); align-items: center; }
+  .hero-split { background: var(--brand-navy); align-items: center; }
   .hero-split .page-hero-bg {
     left: auto; right: 0; width: 52%;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 14%);
-            mask-image: linear-gradient(90deg, transparent 0%, #000 14%);
   }
   .hero-split::before, .hero-split::after { display: none; }
   .hero-split .page-hero-inner { padding-top: clamp(110px, 12vw, 150px); }
@@ -576,7 +569,17 @@ img[data-cms] { transition: opacity 0.3s ease; }
 .hero-dot[aria-current="true"] { width: 28px; background: #fff; }
 @media (prefers-reduced-motion: reduce) { .hero-slides .page-hero-bg { transition: none; transform: none; } }
 @media (max-width: 720px) {
-  .hero-slides { position: relative; aspect-ratio: 1 / 1; -webkit-mask-image: linear-gradient(180deg, #000 72%, transparent); mask-image: linear-gradient(180deg, #000 72%, transparent); }
+  .hero-slides { position: relative; aspect-ratio: 1 / 1; }
   .hero-slides .page-hero-bg { position: absolute; inset: 0; height: 100%; aspect-ratio: auto; -webkit-mask-image: none; mask-image: none; }
-  .hero-dots { right: 50%; transform: translateX(50%); bottom: 64px; }
+  .hero-dots { right: 50%; transform: translateX(50%); bottom: 16px; }
 }
+
+/* Text panel on banner photos — keeps the words readable without darkening the photo itself */
+.hero-card { display: inline-block; max-width: min(660px, 100%); padding: clamp(22px, 3vw, 34px) clamp(22px, 3vw, 38px); border-radius: 16px; background: rgba(8, 24, 50, 0.72); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); box-shadow: 0 18px 48px rgba(4, 12, 28, 0.28); }
+.hero-card > :last-child { margin-bottom: 0; }
+.hero-card h1, .hero-card .page-hero-lead, .hero-card .breadcrumb, .hero-card .eyebrow { text-shadow: none; }
+.hero-split .hero-card { background: none; padding: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; max-width: none; }
+@media (max-width: 720px) {
+  .hero-card { display: block; background: none; padding: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; max-width: none; border-radius: 0; }
+}
+
