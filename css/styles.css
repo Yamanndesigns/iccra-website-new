@@ -602,3 +602,17 @@ img[data-cms] { transition: opacity 0.3s ease; }
 .testimonial-more:hover { text-decoration-color: #fff; }
 .testimonial-small { border-left: 3px solid var(--teal); }
 
+/* Compact banner text panel — small enough that the photo stays the focus */
+@media (min-width: 721px) {
+  .page-hero-inner { padding-bottom: clamp(24px, 3vw, 40px); }
+  .hero-card { max-width: 470px; padding: 22px 26px 24px; border-radius: 14px; background: rgba(8, 24, 50, 0.7); }
+  .hero-card h1 { font-size: clamp(1.7rem, 2.6vw, 2.35rem); max-width: none; margin-bottom: 10px; line-height: 1.1; }
+  .hero-card .page-hero-lead { font-size: 0.95rem; line-height: 1.5; max-width: none; }
+  .hero-card .breadcrumb { margin-bottom: 8px; font-size: 0.75rem; }
+  .hero-card .eyebrow { margin-bottom: 8px; }
+  .hero-card .page-hero-actions { margin-top: 18px; }
+  .hero-card .btn-lg { padding: 11px 20px; font-size: 0.92rem; }
+  .hero-right .hero-card { max-width: 470px; }
+  .home-hero .hero-card { max-width: 520px; }
+}
+
