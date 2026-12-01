@@ -35,9 +35,9 @@ export default {
   ],
   fields: [
     // Homepage
-    { ...photo('homeHero', 'Homepage — banner slide 1', 'The large photo at the top of the homepage. Pick a photo where faces are in the upper/right part; the headline sits bottom-left.'), group: 'home' },
+    { ...photo('homeHero', 'Homepage — banner slide 2 (flag wall)', 'The large photo at the top of the homepage. Pick a photo where faces are in the upper/right part; the headline sits bottom-left.'), group: 'home' },
     { ...photo('heroSlide2', 'Homepage — banner slide 2'), group: 'home' },
-    { ...photo('heroSlide3', 'Homepage — banner slide 3'), group: 'home' },
+    { ...photo('heroSlide3', 'Homepage — banner slide 1 (shown first)'), group: 'home' },
     { ...photo('heroSlide4', 'Homepage — banner slide 4'), group: 'home' },
     { ...photo('heroSlide5', 'Homepage — banner slide 5'), group: 'home' },
     { ...photo('heroSlide6', 'Homepage — banner slide 6'), group: 'home' },
