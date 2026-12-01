@@ -38,6 +38,12 @@ export default {
     { ...photo('homeHero', 'Homepage — main banner', 'The large photo at the top of the homepage. Pick a photo where faces are in the upper/right part; the headline sits bottom-left.'), group: 'home' },
     { ...photo('homeFeature1', 'Homepage — "Academic Excellence" photo'), group: 'home' },
     { ...photo('homeFeature2', 'Homepage — "Islamic Values" photo'), group: 'home' },
+    { ...photo('carousel1', 'Homepage — photo carousel 1'), group: 'home' },
+    { ...photo('carousel2', 'Homepage — photo carousel 2'), group: 'home' },
+    { ...photo('carousel3', 'Homepage — photo carousel 3'), group: 'home' },
+    { ...photo('carousel4', 'Homepage — photo carousel 4'), group: 'home' },
+    { ...photo('carousel5', 'Homepage — photo carousel 5'), group: 'home' },
+    { ...photo('carousel6', 'Homepage — photo carousel 6'), group: 'home' },
 
     // Banner at the top of every other page
     { ...photo('whyHero', 'Why ICCRA — banner'), group: 'banners' },

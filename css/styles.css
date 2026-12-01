@@ -480,3 +480,36 @@ section { padding: var(--section-pad) 0; }
 /* While Sanity photos load, hide the built-in ones so they don't visibly swap */
 .cms-loading img[data-cms] { opacity: 0; }
 img[data-cms] { transition: opacity 0.3s ease; }
+
+/* =========================================================
+   PHOTO CAROUSEL (homepage)
+   ========================================================= */
+.moments { overflow: hidden; }
+.carousel-track {
+  position: relative; display: flex; gap: clamp(12px, 2vw, 22px);
+  overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth;
+  padding: 6px max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))) 18px;
+  scrollbar-width: none; -webkit-overflow-scrolling: touch; outline: none;
+}
+.carousel-track::-webkit-scrollbar { display: none; }
+.carousel-track:focus-visible { box-shadow: inset 0 0 0 2px var(--teal); border-radius: var(--radius-md); }
+.carousel-slide {
+  flex: 0 0 auto; margin: 0; scroll-snap-align: center;
+  height: clamp(300px, 58vh, 560px); border-radius: var(--radius-md); overflow: hidden;
+  box-shadow: var(--shadow-md); opacity: 0.45; transform: scale(0.94);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.carousel-slide.is-active { opacity: 1; transform: none; }
+.carousel-slide img { display: block; height: 100%; width: auto; max-width: min(84vw, 860px); object-fit: cover; }
+.carousel-controls { display: flex; align-items: center; justify-content: center; gap: 18px; margin-top: 22px; padding: 0 var(--gutter); }
+.carousel-btn {
+  width: 46px; height: 46px; border-radius: 50%; border: 1.5px solid var(--teal); background: transparent;
+  color: var(--teal); display: grid; place-items: center; cursor: pointer; transition: background 0.2s, color 0.2s;
+}
+.carousel-btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.carousel-btn:hover, .carousel-btn:focus-visible { background: var(--teal); color: #fff; }
+.carousel-dots { display: flex; gap: 8px; }
+.carousel-dot { width: 8px; height: 8px; border-radius: 999px; border: 0; padding: 0; background: rgba(15, 42, 82, 0.25); cursor: pointer; transition: width 0.3s, background 0.3s; }
+.carousel-dot[aria-selected="true"] { width: 26px; background: var(--teal); }
+@media (prefers-reduced-motion: reduce) { .carousel-track { scroll-behavior: auto; } .carousel-slide { transition: none; } }
+@media (max-width: 720px) { .carousel-slide { height: auto; } .carousel-slide img { width: 84vw; max-width: none; height: auto; aspect-ratio: 4 / 3; object-position: center 40%; } }

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=20261201">
+<link rel="stylesheet" href="css/styles.css?v=20261202">
 </head>
 <body data-page="home">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -116,6 +116,29 @@
     <p class="program-cta reveal"><a href="why-iccra.html" class="btn btn-outline">Why ICCRA →</a></p>
   </section>
 
+  <!-- PHOTO CAROUSEL -->
+  <section class="moments" aria-label="Photos from ICCR Academy">
+    <div class="section-head reveal">
+      <p class="eyebrow">Life at ICCRA</p>
+      <h2>A look inside our school</h2>
+    </div>
+    <div class="carousel" aria-roledescription="carousel">
+      <div class="carousel-track" tabindex="0" aria-label="Photo gallery, use the arrow keys to browse">
+        <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="1 of 6"><img data-cms="carousel1" src="assets/carousel-1.jpg" width="1600" height="1200" alt="ICCR Academy students and teachers in front of the school banner"></figure>
+        <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="2 of 6"><img data-cms="carousel2" src="assets/carousel-2.jpg" width="1600" height="1201" alt="Students in safety goggles and gloves during a soil science lesson" loading="lazy"></figure>
+        <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="3 of 6"><img data-cms="carousel3" src="assets/carousel-3.jpg" width="1290" height="857" alt="Students shaping clay bowls on pottery wheels at a local art studio" loading="lazy"></figure>
+        <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="4 of 6"><img data-cms="carousel4" src="assets/carousel-4.jpg" width="1290" height="966" alt="Students with their teacher in the science classroom" loading="lazy"></figure>
+        <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="5 of 6"><img data-cms="carousel5" src="assets/carousel-5.jpg" width="1200" height="1600" alt="Students working on math with their teacher" loading="lazy"></figure>
+        <figure class="carousel-slide" role="group" aria-roledescription="slide" aria-label="6 of 6"><img data-cms="carousel6" src="assets/carousel-6.jpg" width="1290" height="941" alt="Students and their teacher in front of the Many Cultures, One Community flag wall" loading="lazy"></figure>
+      </div>
+      <div class="carousel-controls">
+        <button type="button" class="carousel-btn carousel-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="carousel-dots" role="tablist" aria-label="Choose a photo"></div>
+        <button type="button" class="carousel-btn carousel-next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+  </section>
+
   <!-- TESTIMONIALS -->
   <section>
     <div class="section-head reveal">
@@ -193,9 +216,9 @@
   </div>
 </div>
 
-<script src="js/partials.js?v=20261201"></script>
-<script src="js/sanity-client.js?v=20261201"></script>
-<script src="js/main.js?v=20261201"></script>
+<script src="js/partials.js?v=20261202"></script>
+<script src="js/sanity-client.js?v=20261202"></script>
+<script src="js/main.js?v=20261202"></script>
 <script>
   initChrome('home');
   fetch('data/testimonials.json').then(r => r.json()).then(items => {
