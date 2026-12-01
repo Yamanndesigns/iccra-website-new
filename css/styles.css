@@ -583,3 +583,9 @@ img[data-cms] { transition: opacity 0.3s ease; }
   .hero-card { display: block; background: none; padding: 0; box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; max-width: none; border-radius: 0; }
 }
 
+/* Banner text panel on the right — for photos whose subject is on the left */
+@media (min-width: 721px) {
+  .hero-right .page-hero-inner { display: flex; justify-content: flex-end; }
+  .hero-right .hero-card { max-width: 540px; }
+}
+
