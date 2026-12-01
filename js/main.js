@@ -291,8 +291,7 @@ function initSlideshows() {
 
     function go(i) {
       current = (i + imgs.length) % imgs.length;
-      const next = imgs[(current + 1) % imgs.length];
-      if (next.loading === 'lazy') next.loading = 'eager'; // warm up the next photo
+      [imgs[current], imgs[(current + 1) % imgs.length]].forEach(img => { if (img.loading === 'lazy') img.loading = 'eager'; }); // load this photo and the next one
       imgs.forEach((img, j) => img.classList.toggle('is-active', j === current));
       dots.forEach((d, j) => d.setAttribute('aria-current', j === current ? 'true' : 'false'));
       if (count) count.textContent = `${current + 1} / ${imgs.length}`;
@@ -346,8 +345,7 @@ function initHeroSlides() {
   });
   function go(i) {
     current = (i + slides.length) % slides.length;
-    const next = slides[(current + 1) % slides.length];
-    if (next.loading === 'lazy') next.loading = 'eager'; // load the next photo ahead of time
+    [slides[current], slides[(current + 1) % slides.length]].forEach(img => { if (img.loading === 'lazy') img.loading = 'eager'; }); // load this photo and the next one
     slides.forEach((s, j) => s.classList.toggle('is-active', j === current));
     dots.forEach((d, j) => d.setAttribute('aria-current', j === current ? 'true' : 'false'));
   }
