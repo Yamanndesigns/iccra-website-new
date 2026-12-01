@@ -71,7 +71,7 @@ async function applyCmsImages() {
 
 /* ---------- Faculty & board ---------- */
 async function loadFaculty() {
-  const fallback = () => fetch('data/faculty.json').then(r => r.json());
+  const fallback = () => fetch('data/faculty.json?v=20261218').then(r => r.json());
   if (!SANITY_ENABLED) return fallback();
   try {
     const data = await fetchSanity(SANITY_QUERIES.faculty);
