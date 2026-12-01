@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=20261203">
+<link rel="stylesheet" href="css/styles.css?v=20261204">
 </head>
 <body data-page="why-iccra">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -51,7 +51,28 @@
       </div>
     </div>
     <div class="feature-row feature-row-reverse reveal">
-      <div class="feature-media"><img data-cms="whyFeature4" src="assets/photo-3d-pen-art.jpg" alt="Student creating artwork with a 3D pen"></div>
+      <div class="feature-media">
+        <div class="slideshow" aria-roledescription="carousel" aria-label="Field trips and activities beyond the classroom">
+          <div class="slideshow-frame" tabindex="0">
+            <img class="slideshow-img is-active" data-cms="beyond1" src="assets/beyond-01-pumpkin-patch-trip.jpg" style="object-position:center 45%" alt="Students gathered on a giant pumpkin at a pumpkin patch field trip">
+            <img class="slideshow-img" data-cms="beyond2" src="assets/beyond-02-bowling-trip.jpg" style="object-position:center 45%" alt="Students smiling together on a bowling outing" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond3" src="assets/beyond-03-pond-nets.jpg" style="object-position:center 50%" alt="Students exploring a pond with nets on a nature field trip" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond4" src="assets/beyond-04-pottery-wheel.jpg" style="object-position:center" alt="A student shaping clay on a pottery wheel at a local art studio" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond5" src="assets/beyond-05-movie-outing.jpg" style="object-position:center" alt="Students relaxing in recliners at a movie outing" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond6" src="assets/beyond-06-gps-activity.jpg" style="object-position:center 25%" alt="Students using handheld GPS devices outdoors" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond7" src="assets/beyond-07-arcade-trip.jpg" style="object-position:center" alt="Two students playing racing games at an arcade" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond8" src="assets/beyond-08-turtle-visit.jpg" style="object-position:center 45%" alt="Students meeting a turtle during a science visit" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond9" src="assets/beyond-09-nature-center-pelts.jpg" style="object-position:center 35%" alt="Students touching animal pelts with a nature center guide" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond10" src="assets/beyond-10-corn-maze.jpg" style="object-position:center 62%" alt="Students reading a sign in a corn maze" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond11" src="assets/beyond-11-nature-walk.jpg" style="object-position:center 35%" alt="Students examining a plant on a nature walk" loading="lazy">
+            <img class="slideshow-img" data-cms="beyond12" src="assets/beyond-12-goat-petting.jpg" style="object-position:center 55%" alt="Students petting a goat at a farm" loading="lazy">
+            <button type="button" class="slideshow-btn slideshow-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" class="slideshow-btn slideshow-next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            <span class="slideshow-count" aria-live="polite">1 / 12</span>
+          </div>
+          <div class="slideshow-dots" aria-label="Choose a photo"></div>
+        </div>
+      </div>
       <div class="feature-text">
         <p class="feature-kicker">04 — Whole-Child Development</p>
         <h3>Growing beyond the classroom</h3>
@@ -90,9 +111,9 @@
   <defs><g id="khatam-star"><path d="M100 10 L118 70 L180 55 L134 100 L180 145 L118 130 L100 190 L82 130 L20 145 L66 100 L20 55 L82 70 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></g></defs>
 </svg>
 
-<script src="js/partials.js?v=20261203"></script>
-<script src="js/sanity-client.js?v=20261203"></script>
-<script src="js/main.js?v=20261203"></script>
+<script src="js/partials.js?v=20261204"></script>
+<script src="js/sanity-client.js?v=20261204"></script>
+<script src="js/main.js?v=20261204"></script>
 <script>
   initChrome('why-iccra');
   fetch('data/testimonials.json').then(r => r.json()).then(items => {

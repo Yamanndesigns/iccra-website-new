@@ -63,7 +63,19 @@ export default {
     { ...photo('whyFeature1', 'Why ICCRA — 01 Academic Excellence'), group: 'why' },
     { ...photo('whyFeature2', 'Why ICCRA — 02 Islamic Values'), group: 'why' },
     { ...photo('whyFeature3', 'Why ICCRA — 03 Teachers'), group: 'why' },
-    { ...photo('whyFeature4', 'Why ICCRA — 04 Whole-Child Development'), group: 'why' },
+    // 04 Whole-Child Development is now a slideshow of 12 photos
+    { ...photo('beyond1', 'Why ICCRA — Growing beyond the classroom slideshow 1'), group: 'why' },
+    { ...photo('beyond2', 'Why ICCRA — Growing beyond the classroom slideshow 2'), group: 'why' },
+    { ...photo('beyond3', 'Why ICCRA — Growing beyond the classroom slideshow 3'), group: 'why' },
+    { ...photo('beyond4', 'Why ICCRA — Growing beyond the classroom slideshow 4'), group: 'why' },
+    { ...photo('beyond5', 'Why ICCRA — Growing beyond the classroom slideshow 5'), group: 'why' },
+    { ...photo('beyond6', 'Why ICCRA — Growing beyond the classroom slideshow 6'), group: 'why' },
+    { ...photo('beyond7', 'Why ICCRA — Growing beyond the classroom slideshow 7'), group: 'why' },
+    { ...photo('beyond8', 'Why ICCRA — Growing beyond the classroom slideshow 8'), group: 'why' },
+    { ...photo('beyond9', 'Why ICCRA — Growing beyond the classroom slideshow 9'), group: 'why' },
+    { ...photo('beyond10', 'Why ICCRA — Growing beyond the classroom slideshow 10'), group: 'why' },
+    { ...photo('beyond11', 'Why ICCRA — Growing beyond the classroom slideshow 11'), group: 'why' },
+    { ...photo('beyond12', 'Why ICCRA — Growing beyond the classroom slideshow 12'), group: 'why' },
 
     // Student Life gallery
     { ...photo('studentLifeGallery1', 'Student Life — large gallery photo'), group: 'life' },
