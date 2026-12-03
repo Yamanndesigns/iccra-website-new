@@ -695,4 +695,5 @@ img[data-cms] { transition: opacity 0.3s ease; }
 .hero-below .page-hero-lead { color: var(--ink-soft); text-shadow: none; font-size: clamp(1.1rem, 1.5vw, 1.35rem) !important; max-width: 60ch; }
 .hero-below .breadcrumb, .hero-below .breadcrumb a { color: var(--ink-soft); text-shadow: none; }
 @media (max-width: 720px) { .hero-below .page-hero-bg { height: auto; aspect-ratio: 4 / 3; } }
+@media (min-width: 721px) { .hero-tl .hero-card { max-width: 360px; } }
 
