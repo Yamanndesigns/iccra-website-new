@@ -53,6 +53,7 @@ export default {
     { ...photo('facultySlide4', 'Faculty — banner slide 4'), group: 'banners' },
     { ...photo('facultySlide5', 'Faculty — banner slide 5'), group: 'banners' },
     { ...photo('facultySlide7', 'Faculty — banner slide 7'), group: 'banners' },
+    { ...photo('facultySlide8', 'Faculty — banner slide 8'), group: 'banners' },
     { ...photo('studentLifeHero', 'Student Life — banner'), group: 'banners' },
     { ...photo('admissionsHero', 'Admissions — banner'), group: 'banners' },
     { ...photo('faqHero', 'FAQ — banner'), group: 'banners' },

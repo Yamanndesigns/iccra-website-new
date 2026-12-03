@@ -5,7 +5,7 @@
    of site.json mirrors a single "siteSettings" document. */
 
 async function loadSiteSettings() {
-  const res = await fetch('data/site.json');
+  const res = await fetch('data/site.json?v=20261226');
   if (!res.ok) throw new Error('Could not load site settings');
   return res.json();
 }
