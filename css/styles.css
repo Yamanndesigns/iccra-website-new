@@ -697,3 +697,12 @@ img[data-cms] { transition: opacity 0.3s ease; }
 @media (max-width: 720px) { .hero-below .page-hero-bg { height: auto; aspect-ratio: 4 / 3; } }
 @media (min-width: 721px) { .hero-tl .hero-card { max-width: 360px; } }
 
+/* Slideshow dots must stay clickable: the text layer spans the banner, so let clicks pass through it */
+.page-hero-inner { pointer-events: none; }
+.page-hero-inner a, .page-hero-inner button, .page-hero-inner .hero-card { pointer-events: auto; }
+.hero-slides { z-index: auto; }
+.hero-slides .page-hero-bg { z-index: 0; }
+.hero-dots { z-index: 5; }
+.hero-dot { position: relative; }
+.hero-dot::after { content: ""; position: absolute; inset: -8px; } /* bigger tap area */
+
