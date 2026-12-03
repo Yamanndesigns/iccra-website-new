@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css?v=20261230">
+<link rel="stylesheet" href="css/styles.css?v=20261231">
 <style>
   .band-list { max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); display: flex; flex-direction: column; gap: 2px; border-radius: var(--radius-md); overflow: hidden; box-shadow: var(--shadow-md); }
   .band-row { display: grid; grid-template-columns: 0.55fr 1fr 1fr; background: var(--white); }
@@ -152,9 +152,9 @@
   <defs><g id="khatam-star"><path d="M100 10 L118 70 L180 55 L134 100 L180 145 L118 130 L100 190 L82 130 L20 145 L66 100 L20 55 L82 70 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></g></defs>
 </svg>
 
-<script src="js/partials.js?v=20261230"></script>
-<script src="js/sanity-client.js?v=20261230"></script>
-<script src="js/main.js?v=20261230"></script>
+<script src="js/partials.js?v=20261231"></script>
+<script src="js/sanity-client.js?v=20261231"></script>
+<script src="js/main.js?v=20261231"></script>
 <script>
   initChrome('curriculum');
 
@@ -166,9 +166,15 @@
         <h3>${data.islamic.title}</h3>
         <p class="panel-intro">${data.islamic.summary}</p>
         <ul class="panel-list">${data.islamic.subjects.map(s => `<li>${s}</li>`).join('')}</ul>
-        <div class="panel-photos">
-          <img data-cms="islamicPhoto1" style="object-position:center 40%" src="assets/photo-wudu-lesson.jpg" alt="A teacher showing students how to make wudu" loading="lazy">
-          <img data-cms="islamicPhoto2" class="photo-brighten" style="object-position:center 49%" src="assets/photo-islamic-lesson.jpg" alt="Students following an Islamic studies lesson on the classroom screen" loading="lazy">
+        <div class="slideshow panel-slideshow" aria-roledescription="carousel" aria-label="Islamic studies photos">
+          <div class="slideshow-frame" tabindex="0">
+            <img class="slideshow-img is-active" data-cms="islamicPhoto1" style="object-position:center 40%" src="assets/photo-wudu-lesson.jpg" alt="A teacher showing students how to make wudu">
+            <img class="slideshow-img photo-brighten" data-cms="islamicPhoto2" style="object-position:center 55%" src="assets/photo-islamic-lesson.jpg" alt="Students following an Islamic studies lesson on the classroom screen">
+            <button type="button" class="slideshow-btn slideshow-prev" aria-label="Previous photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" class="slideshow-btn slideshow-next" aria-label="Next photo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+            <span class="slideshow-count" aria-live="polite">1 / 2</span>
+          </div>
+          <div class="slideshow-dots" aria-label="Choose a photo"></div>
         </div>
       </article>
       <article class="program-panel panel-academic">
@@ -180,6 +186,7 @@
     `;
     initReveals();
     if (typeof applyCmsImages === 'function') applyCmsImages();
+    if (typeof initSlideshows === 'function') initSlideshows();
   });
 
   fetch('data/curriculum.json').then(r => r.json()).then(data => {

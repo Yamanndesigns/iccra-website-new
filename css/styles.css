@@ -706,3 +706,19 @@ img[data-cms] { transition: opacity 0.3s ease; }
 .hero-dot { position: relative; }
 .hero-dot::after { content: ""; position: absolute; inset: -8px; } /* bigger tap area */
 
+/* Islamic Studies panel: one photo frame (two photos fading) that fills the panel's leftover space */
+.panel-slideshow { margin-top: 30px; }
+.panel-slideshow .slideshow-frame { aspect-ratio: 4 / 3; box-shadow: none; }
+.panel-slideshow .slideshow-dot { background: rgba(255,255,255,0.3); }
+.panel-slideshow .slideshow-dot[aria-current="true"] { background: #fff; }
+@media (min-width: 901px) {
+  .panel-islamic .panel-slideshow { flex: 1 1 auto; display: flex; flex-direction: column; min-height: 300px; }
+  .panel-islamic .panel-slideshow .slideshow-frame { flex: 1 1 auto; aspect-ratio: auto; min-height: 280px; }
+}
+.panel-slideshow .slideshow-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; opacity: 0; transition: opacity 0.9s ease; }
+.panel-slideshow .slideshow-img.is-active { opacity: 1; }
+@media (min-width: 901px) {
+  .panel-islamic .panel-slideshow { flex: 1 1 0; min-height: 0; }
+  .panel-islamic .panel-slideshow .slideshow-frame { flex: 1 1 0; min-height: 260px; }
+}
+
