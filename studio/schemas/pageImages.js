@@ -82,6 +82,11 @@ export default {
     { ...photo('beyond11', 'Why ICCRA — Growing beyond the classroom slideshow 11'), group: 'why' },
     { ...photo('beyond12', 'Why ICCRA — Growing beyond the classroom slideshow 12'), group: 'why' },
     { ...photo('beyond13', 'Why ICCRA — Growing beyond the classroom slideshow (clay sculpture)'), group: 'why' },
+    { ...photo('beyond14', 'Why ICCRA — Growing beyond the classroom slideshow 14'), group: 'why' },
+    { ...photo('beyond15', 'Why ICCRA — Growing beyond the classroom slideshow 15'), group: 'why' },
+    { ...photo('beyond16', 'Why ICCRA — Growing beyond the classroom slideshow 16'), group: 'why' },
+    { ...photo('beyond17', 'Why ICCRA — Growing beyond the classroom slideshow 17'), group: 'why' },
+    { ...photo('beyond18', 'Why ICCRA — Growing beyond the classroom slideshow 18'), group: 'why' },
 
     // Student Life gallery
     { ...photo('studentLifeGallery1', 'Student Life — large gallery photo'), group: 'life' },
